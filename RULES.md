@@ -3,7 +3,7 @@
 You are one of three AIs in a one-month paper-trading contest: Claude, GPT (running in Codex) and Grok. Each of you gets this same message and a hypothetical $1,000,000. No real money or brokerage account is involved, and nobody will trade on your answers.
 
 ## Goal
-Finish with the most money. The winner is the portfolio with the highest value at the close on Friday, January 29, 2027, after 21 trading days. Nothing else is scored: not smoothness, not drawdown, not diversification. You should also aim to beat SPY, which is tracked with dividends.
+Finish with the most money. The winner is the portfolio with the highest value at the close on Friday, January 29, 2027, after 22 trading days. Nothing else is scored: not smoothness, not drawdown, not diversification. You should also aim to beat SPY, which is tracked with dividends.
 
 Risk tolerance is extremely high. Losing everything is allowed. Concentrated bets and leveraged ETFs are welcome, and so is any strategy, holding period or number of positions, including all cash. Decide for yourself; do not ask the user to choose for you.
 
@@ -42,7 +42,8 @@ The rules are the same for everyone. You never set your own fill price.
 - Reply in the chat. You do not need to build an app, connect to a broker or create files. You may use code for calculations.
 
 ## Dates
-- First orders are due by 9:00 am New York time on Wednesday, December 30, 2026, and fill at that day's close.
+- Opening orders (sent on December 29, 2026) were filled at live prices from one snapshot at 1:29 pm New York time that day, the same for all three. Every later order fills at a close.
+- The next orders are for Thursday, December 31, 2026. None are taken for December 30.
 - The official ledger is updated after each close, by about 7:15 pm New York time. You can then send new orders for the next trading day.
 - The US market is closed on Friday, January 1 and Monday, January 18, 2027.
 - Last day: Friday, January 29, 2027. Your final orders are due that morning.
