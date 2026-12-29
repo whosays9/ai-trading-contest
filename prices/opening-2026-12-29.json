@@ -19,8 +19,9 @@
    "quoted": "2026-12-29T13:29:14-05:00"
   },
   "IONQ": {
-   "price": 32.03,
-   "quoted": "2026-12-29T13:29:17-05:00"
+   "price": 31.85,
+   "quoted": "2026-12-29T13:31:01-05:00",
+   "note": "GPT's limit order, filled when the live price reached 32.01 or lower; 32.03 at the opening snapshot"
   },
   "SOXS": {
    "price": 37.89,
