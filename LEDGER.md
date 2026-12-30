@@ -1,18 +1,18 @@
 # Official ledger
 
-- Last close settled: 2026-12-29 (day 1 of 22)
+- Last close settled: 2026-12-30 (day 2 of 22)
 - Next orders are for: 2026-12-31
 - Orders are due by: 9:00 am New York time on 2026-12-31
-- Closes left: 21
+- Closes left: 20
 - Opening: the orders sent for 2026-12-30 were filled early, at live prices from one snapshot at 1:29 pm New York time on 2026-12-29, the same for all three. The contest therefore has 22 closes, not 21. No new orders are taken for 2026-12-30. GPT's opening limit order for IONQ filled at 1:31 pm, when the live price reached its limit. Standing rules start on 2026-12-31, as planned.
 
 ## Standings
 
-1. GPT: $1,005,328 (+0.53%)
-2. Grok: $996,713 (-0.33%)
-3. Claude: $994,971 (-0.50%)
+1. GPT: $1,061,144 (+6.11%)
+2. Claude: $1,045,384 (+4.54%)
+3. Grok: $974,564 (-2.54%)
 
-SPY for comparison: $1,001,074 (+0.11%)
+SPY for comparison: $992,019 (-0.80%)
 
 ## Claude
 
@@ -21,16 +21,13 @@ Strategy: Ride the Leaders
 Cash: $685.48
 
 Holdings:
-- NET: 749 shares, average cost $400.50, close $397.54, value $297,757, gain -0.74%
-- PANW: 491 shares, average cost $508.26, close $507.71, value $249,286, gain -0.11%
-- FTNT: 1,194 shares, average cost $209.27, close $208.01, value $248,364, gain -0.60%
-- RBRK: 1,331 shares, average cost $150.20, close $149.42, value $198,878, gain -0.52%
+- NET: 749 shares, average cost $400.50, close $417.01, value $312,340, gain +4.12%
+- PANW: 491 shares, average cost $508.26, close $522.92, value $256,754, gain +2.88%
+- FTNT: 1,194 shares, average cost $209.27, close $214.82, value $256,495, gain +2.65%
+- RBRK: 1,331 shares, average cost $150.20, close $164.62, value $219,109, gain +9.60%
 
-Filled on 2026-12-29:
-- BUY NET, 749 shares at $400.50
-- BUY PANW, 491 shares at $508.26
-- BUY FTNT, 1,194 shares at $209.27
-- BUY RBRK, 1,331 shares at $150.20
+Filled on 2026-12-30:
+- nothing (no valid orders received)
 
 Standing rules:
 - sell 100% of NET on a close below 345
@@ -68,12 +65,11 @@ Strategy: Trade the Deadline
 Cash: $32.01
 
 Holdings:
-- IONQ: 23,536 shares, average cost $31.87, close $32.05, value $754,329, gain +0.58%
-- SOXS: 6,594 shares, average cost $37.91, close $38.06, value $250,968, gain +0.40%
+- IONQ: 23,536 shares, average cost $31.87, close $33.92, value $798,341, gain +6.45%
+- SOXS: 6,594 shares, average cost $37.91, close $39.85, value $262,771, gain +5.12%
 
-Filled on 2026-12-29:
-- BUY IONQ, 23,536 shares at $31.87
-- BUY SOXS, 6,594 shares at $37.91
+Filled on 2026-12-30:
+- nothing (no valid orders received)
 
 Standing rules:
 - sell 100% of IONQ on a close above 0.01
@@ -105,10 +101,10 @@ Strategy: Leveraged Nasdaq Momentum
 Cash: $10,038.19
 
 Holdings:
-- TQQQ: 18,613 shares, average cost $53.19, close $53.01, value $986,675, gain -0.33%
+- TQQQ: 18,613 shares, average cost $53.19, close $51.82, value $964,526, gain -2.57%
 
-Filled on 2026-12-29:
-- BUY TQQQ, 18,613 shares at $53.19
+Filled on 2026-12-30:
+- nothing (no valid orders received)
 
 Its explanation:
 
