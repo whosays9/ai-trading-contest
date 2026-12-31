@@ -1,0 +1,83 @@
+{
+ "FTNT": {
+  "close": 213.67,
+  "avg_volume": 6501655.0,
+  "fresh": true,
+  "allowed": true,
+  "name": "Fortinet, Inc.",
+  "dividend": 0,
+  "split": 1
+ },
+ "IONQ": {
+  "close": 32.49,
+  "avg_volume": 35922190.0,
+  "fresh": true,
+  "allowed": true,
+  "name": "IonQ, Inc.",
+  "dividend": 0,
+  "split": 1
+ },
+ "NET": {
+  "close": 410.41,
+  "avg_volume": 5895170.0,
+  "fresh": true,
+  "allowed": true,
+  "name": "Cloudflare, Inc.",
+  "dividend": 0,
+  "split": 1
+ },
+ "PANW": {
+  "close": 514.17,
+  "avg_volume": 7807100.0,
+  "fresh": true,
+  "allowed": true,
+  "name": "Palo Alto Networks, Inc.",
+  "dividend": 0,
+  "split": 1
+ },
+ "RBRK": {
+  "close": 167.97,
+  "avg_volume": 4296135.0,
+  "fresh": true,
+  "allowed": true,
+  "name": "Rubrik, Inc.",
+  "dividend": 0,
+  "split": 1
+ },
+ "S": {
+  "close": 39.29,
+  "avg_volume": 15025845.0,
+  "fresh": true,
+  "allowed": true,
+  "name": "SentinelOne, Inc.",
+  "dividend": 0,
+  "split": 1
+ },
+ "SOXS": {
+  "close": 41.85,
+  "avg_volume": 104879425.0,
+  "fresh": true,
+  "allowed": true,
+  "name": "Direxion Daily Semiconductor Bear 3X Shares",
+  "dividend": 0,
+  "split": 1
+ },
+ "SPY": {
+  "close": 723.41,
+  "avg_volume": 51177380.0,
+  "fresh": true,
+  "allowed": true,
+  "name": "State Street SPDR S&P 500 ETF Trust",
+  "dividend": 0,
+  "split": 1
+ },
+ "TQQQ": {
+  "close": 50.05,
+  "avg_volume": 83410755.0,
+  "fresh": true,
+  "allowed": true,
+  "name": "ProShares UltraPro QQQ",
+  "dividend": 0,
+  "split": 1
+ }
+}
